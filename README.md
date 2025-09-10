@@ -15,7 +15,7 @@ This repository contains a PyTorch implementation of a U-Net model for **pneumot
 - False positive rate on negatives was reduced by combining:
   - Border suppression loss
   - Post-processing (connected component filtering)
-  - 
+
 ## Current Challenges & Work in Progress
 During experiments, I observed that the model tends to learn **spurious features at the image border (e.g., predicting a vertical line along the left-bottom edge)** instead of the actual pneumothorax regions.  
 
